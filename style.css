@@ -1,0 +1,378 @@
+/* ポートフォリオのCSS */
+/* メインの色は紺色にしました */
+/* 上のボタンで日本語と英語を切りかえます */
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #fdfcf9;
+  color: #222;
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  font-size: 16px;
+  line-height: 1.75;
+}
+
+a { color: #1e3a5f; }
+a:hover { opacity: 0.8; }
+
+/* 英語のページは最初は隠しておきます */
+.lang-en { display: none; }
+
+/* ヘッダー */
+header {
+  background: #fdfcf9;
+  border-bottom: 1px solid #ddd8cf;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header-inner {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.site-name {
+  font-size: 17px;
+  font-weight: bold;
+  color: #222;
+  text-decoration: none;
+  padding: 14px 0;
+}
+.site-name span { color: #1e3a5f; }
+nav { display: flex; flex-wrap: wrap; }
+nav a {
+  color: #222;
+  font-size: 14px;
+  text-decoration: none;
+  padding: 14px 10px;
+  display: inline-flex;
+  align-items: center;
+}
+nav a:hover { color: #1e3a5f; text-decoration: underline; }
+
+/* 言語を切りかえるボタン */
+.lang-btns {
+  display: flex;
+  gap: 6px;
+  padding: 10px 0;
+}
+.lang-btn {
+  font-family: inherit;
+  font-size: 13.5px;
+  background: #fff;
+  color: #1e3a5f;
+  border: 1px solid #1e3a5f;
+  border-radius: 3px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+.lang-btn:hover { opacity: 0.7; }
+.lang-btn.on {
+  background: #1e3a5f;
+  color: #fff;
+}
+
+main {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 0 20px 64px;
+}
+
+/* トップの紹介 */
+.intro {
+  padding: 52px 0 40px;
+  border-bottom: 1px solid #ddd8cf;
+}
+.intro-top {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+}
+.intro-text { flex: 1; min-width: 0; }
+
+/* 自分の写真 */
+.photo-box {
+  flex: 0 0 150px;
+  height: 190px;
+  border: 1px solid #ddd8cf;
+  background: #f5f2ec;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+}
+.photo-box:hover { opacity: 0.85; }
+
+.intro .from {
+  font-size: 14px;
+  margin: 0 0 10px;
+}
+h1 {
+  font-size: 40px;
+  line-height: 1.25;
+  margin: 0 0 4px;
+}
+.name-jp {
+  font-size: 18px;
+  color: #3a3a3a;
+  margin: 0 0 22px;
+}
+.target {
+  display: inline-block;
+  border: 1px solid #1e3a5f;
+  color: #1e3a5f;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 5px 12px;
+  margin-bottom: 20px;
+  border-radius: 3px;
+}
+.intro p.lead {
+  font-size: 16.5px;
+  max-width: 640px;
+  margin: 0 0 14px;
+}
+.intro-facts {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  font-size: 14.5px;
+}
+.intro-facts li {
+  padding: 7px 0;
+  border-top: 1px dotted #ddd8cf;
+}
+.intro-facts b {
+  color: #222;
+  display: inline-block;
+  min-width: 92px;
+}
+
+/* セクション共通 */
+section {
+  padding: 44px 0 8px;
+  scroll-margin-top: 84px;
+}
+h2 {
+  font-size: 24px;
+  line-height: 1.4;
+  margin: 0 0 6px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #222;
+}
+.note {
+  font-size: 14.5px;
+  margin: 12px 0 20px;
+}
+h3 { font-size: 18px; margin: 28px 0 8px; }
+p { margin: 0 0 14px; }
+.small { font-size: 14px; color: #3a3a3a; }
+
+/* スキルの表 */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  margin: 6px 0 10px;
+}
+th, td {
+  border: 1px solid #ddd8cf;
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+th { background: #f5f2ec; width: 32%; }
+td ul { margin: 0; padding-left: 18px; }
+td li { margin: 2px 0; }
+
+/* 作品 */
+.work {
+  background: #fff;
+  border: 1px solid #ddd8cf;
+  border-radius: 4px;
+  padding: 24px;
+  margin: 0 0 22px;
+}
+.work:hover { background: #fbf9f4; }
+.work-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+.work h3 { margin: 0; font-size: 20px; }
+.work .kind {
+  font-size: 13px;
+  color: #1e3a5f;
+  font-weight: bold;
+  white-space: nowrap;
+}
+.work .tech { font-size: 13.5px; color: #3a3a3a; margin: 0 0 12px; }
+
+/* 作ったサイトのイメージ図 */
+.preview {
+  border: 1px solid #ddd8cf;
+  border-radius: 4px;
+  overflow: hidden;
+  margin: 14px 0 16px;
+  background: #f5f2ec;
+}
+.preview-bar {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 8px 10px;
+  border-bottom: 1px solid #ddd8cf;
+  background: #fff;
+}
+.preview-bar i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #ddd8cf;
+  display: block;
+}
+.preview-bar span { font-size: 12px; color: #3a3a3a; margin-left: 6px; }
+.preview-body { padding: 20px; }
+.preview-title { font-size: 19px; font-weight: bold; margin: 0 0 4px; line-height: 1.4; }
+.preview-sub { font-size: 13px; color: #3a3a3a; margin: 0 0 14px; }
+.preview-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.preview-chip {
+  border: 1px solid #ddd8cf;
+  background: #fff;
+  font-size: 13px;
+  padding: 8px 12px;
+  border-radius: 3px;
+  flex: 1 1 120px;
+  text-align: center;
+}
+.preview-chip:hover { background: #f5f2ec; }
+.preview-chip b { display: block; font-size: 14px; }
+.work dl { margin: 14px 0 0; font-size: 14.5px; }
+.work dt { font-weight: bold; margin-top: 12px; }
+.work dd { margin: 2px 0 0; }
+
+/* 経歴のリスト */
+.timeline { list-style: none; margin: 8px 0 0; padding: 0; }
+.timeline li {
+  display: flex;
+  gap: 16px;
+  padding: 11px 0;
+  border-bottom: 1px dotted #ddd8cf;
+}
+.timeline .when { flex: 0 0 118px; font-size: 14px; color: #3a3a3a; }
+.timeline .what { font-size: 15px; }
+.timeline .what span { display: block; font-size: 13.5px; color: #3a3a3a; }
+
+/* 自己PRの箱 */
+.pr-box {
+  background: #f5f2ec;
+  border-radius: 4px;
+  padding: 20px 22px;
+  margin-top: 6px;
+}
+.pr-box p { margin-bottom: 14px; }
+.pr-box p:last-child { margin-bottom: 0; }
+
+/* 連絡先 */
+.contact-box {
+  border: 1px solid #ddd8cf;
+  background: #fff;
+  border-radius: 4px;
+  padding: 22px;
+  margin-top: 14px;
+}
+.contact-box p { margin: 0 0 14px; }
+.mail-slot {
+  border: 1px dashed #ddd8cf;
+  padding: 12px 14px;
+  font-size: 15px;
+  color: #3a3a3a;
+  border-radius: 3px;
+  margin-top: 10px;
+}
+
+/* フッター */
+footer { border-top: 1px solid #ddd8cf; margin-top: 56px; }
+.footer-inner {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 20px;
+  font-size: 13px;
+  color: #3a3a3a;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+/* 英語のフッターは最初は隠す */
+.footer-inner.lang-en { display: none; }
+
+/* スマホ用 */
+@media (max-width: 640px) {
+  h1 { font-size: 32px; }
+  .intro { padding-top: 36px; }
+  .intro-top { gap: 16px; }
+  .photo-box { flex-basis: 104px; height: 132px; font-size: 13px; }
+  .timeline li { flex-direction: column; gap: 0; }
+  .timeline .when { flex: none; }
+  th { width: 38%; }
+  nav a { padding: 12px 7px; }
+}
+
+/* ダークモード */
+@media (prefers-color-scheme: dark) {
+  body { background: #1c1b19; color: #ece9e3; }
+  a { color: #aac8ec; }
+  header { background: #1c1b19; border-bottom-color: #3d3a35; }
+  .site-name { color: #ece9e3; }
+  .site-name span { color: #aac8ec; }
+  nav a { color: #ece9e3; }
+  nav a:hover { color: #aac8ec; }
+  .lang-btn { background: #232120; color: #aac8ec; border-color: #aac8ec; }
+  .lang-btn.on { background: #aac8ec; color: #1c1b19; }
+  .intro { border-bottom-color: #3d3a35; }
+  .photo-box { background: #242220; border-color: #3d3a35; color: #d6d1c4; }
+  .name-jp { color: #d6d1c4; }
+  .target { border-color: #aac8ec; color: #aac8ec; }
+  .intro-facts li { border-top-color: #3d3a35; }
+  .intro-facts b { color: #ece9e3; }
+  h2 { border-bottom-color: #ece9e3; }
+  .small { color: #d6d1c4; }
+  th, td { border-color: #3d3a35; }
+  th { background: #242220; }
+  .work { border-color: #3d3a35; background: #232120; }
+  .work:hover { background: #2a2724; }
+  .work .kind { color: #aac8ec; }
+  .work .tech { color: #d6d1c4; }
+  .preview { border-color: #3d3a35; background: #242220; }
+  .preview-bar { border-bottom-color: #3d3a35; background: #232120; }
+  .preview-bar i { background: #3d3a35; }
+  .preview-bar span { color: #d6d1c4; }
+  .preview-sub { color: #d6d1c4; }
+  .preview-chip { border-color: #3d3a35; background: #232120; }
+  .preview-chip:hover { background: #2a2724; }
+  .timeline li { border-bottom-color: #3d3a35; }
+  .timeline .when { color: #d6d1c4; }
+  .timeline .what span { color: #d6d1c4; }
+  .pr-box { background: #242220; }
+  .contact-box { border-color: #3d3a35; background: #232120; }
+  .mail-slot { border-color: #3d3a35; color: #d6d1c4; }
+  footer { border-top-color: #3d3a35; }
+  .footer-inner { color: #d6d1c4; }
+}

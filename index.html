@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="ja">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:,">
+  <title>クンワル・ニキル — ポートフォリオ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Kunwar Nikhil のポートフォリオ -->
+  <!-- 上のボタンで日本語と英語を切りかえます -->
+
+  <!-- ヘッダー -->
+  <header>
+    <div class="header-inner">
+      <a class="site-name" href="#top">KUNWAR NIKHIL <span>/ Portfolio</span></a>
+      <nav class="lang-jp">
+        <a href="#about">自己紹介</a>
+        <a href="#skills">スキル</a>
+        <a href="#works">制作物</a>
+        <a href="#profile">経歴</a>
+        <a href="#contact">連絡先</a>
+      </nav>
+      <nav class="lang-en">
+        <a href="#about-en">About</a>
+        <a href="#skills-en">Skills</a>
+        <a href="#works-en">Works</a>
+        <a href="#profile-en">Profile</a>
+        <a href="#contact-en">Contact</a>
+      </nav>
+      <div class="lang-btns">
+        <button id="btn-jp" class="lang-btn on" onclick="showLang('jp')">日本語</button>
+        <button id="btn-en" class="lang-btn" onclick="showLang('en')">English</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ================= 日本語のページ ================= -->
+    <div class="lang-jp">
+
+      <!-- トップの紹介 -->
+      <div class="intro">
+        <div class="intro-top">
+          <!-- 自分の写真 -->
+          <div class="photo-box"><img
+              src="images/photo.jpg"
+              alt="クンワル・ニキルの写真"></div>
+          <div class="intro-text">
+            <p class="from">ネパール出身、東京在住</p>
+            <h1>KUNWAR NIKHIL</h1>
+            <p class="name-jp">クンワル　ニキル</p>
+            <span class="target">志望職種： Webデザイナー / Webプログラマー</span>
+            <p class="lead">
+              こんにちは、ニキルです。東京マルチ・AI専門学校のWebエンジニア科に通っています。
+              Webデザインとプログラミングを勉強していて、卒業後はWebデザイナー／
+              Webプログラマーとして働きたいと考えています。
+            </p>
+            <p class="lead">
+              ウェブサイトの企画・デザインから、HTML・CSS・JavaScriptを使った制作、
+              PHPやデータベースを使った開発まで、学校で幅広く勉強しています。
+            </p>
+          </div>
+        </div>
+        <ul class="intro-facts">
+          <li><b>学校</b> 東京マルチ・AI専門学校　Webエンジニア科（2025年4月入学 / 2027年3月卒業見込み）</li>
+          <li><b>出身</b> ネパール</li>
+          <li><b>在住</b> 東京、日本</li>
+        </ul>
+      </div>
+
+      <!-- 自己紹介 -->
+      <section id="about">
+        <h2>自己紹介</h2>
+        <p>
+          ネパールから日本に留学しました。最初は日本語学校で日本語を勉強し、
+          2025年4月からは東京・新宿の東京マルチ・AI専門学校で
+          Webエンジニアリングを勉強しています。
+        </p>
+        <p>
+          学科では、ウェブサイトの企画からデザイン、制作までを学んでいます。
+          デザインだけ、コードだけではなく、全体の流れを一緒に勉強しています。
+          2年次にはサーバー構築、データベース、SEOの基礎も勉強します。
+        </p>
+        <p>
+          学校の外では日本でアルバイトをしています。最初はヤマト運輸、
+          現在はファミリーマートで働いています。日本で働くことで、責任感と、
+          いろいろな人と丁寧にコミュニケーションを取ることを学びました。
+        </p>
+
+        <h3>自己PR</h3>
+        <div class="pr-box">
+          <p>
+            私の強みは、チームワークと最後まであきらめないことです。
+            ネパールでクリケットをしていたとき、私のチームは地区大会で優勝しました。
+            試合中は苦しい場面やプレッシャーもありましたが、自分の役割を果たし、
+            チームメイトと声をかけ合いながら、みんなで勝つことができました。
+          </p>
+          <p>
+            会社でも同じように働きたいです。周りの人とよくコミュニケーションを取り、
+            自分の仕事に責任を持ち、チームで一緒に問題を解決していきたいです。
+          </p>
+        </div>
+      </section>
+
+      <!-- スキル -->
+      <section id="skills">
+        <h2>スキル・勉強していること</h2>
+        <p class="note">学校の学科で勉強している科目と、自分のプロジェクトで使っているツールです。</p>
+
+        <table>
+          <tr>
+            <th>Web制作</th>
+            <td>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>プログラミング / DB</th>
+            <td>
+              <ul>
+                <li>PHP</li>
+                <li>Java</li>
+                <li>SQL / データベース</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>デザイン・企画</th>
+            <td>
+              <ul>
+                <li>Webデザイン / UIデザイン</li>
+                <li>Photoshop / Illustrator（基礎）</li>
+                <li>ウェブサイトの企画</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>その他</th>
+            <td>
+              <ul>
+                <li>サーバー構築の基礎</li>
+                <li>SEOの基礎</li>
+                <li>チーム開発</li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+
+        <h3>資格</h3>
+        <table>
+          <tr>
+            <th>2025年7月</th>
+            <td>サーティファイ Webクリエイター能力認定試験 スタンダード　合格</td>
+          </tr>
+          <tr>
+            <th>2026年1月</th>
+            <td>サーティファイ Webクリエイター能力認定試験 エキスパート　合格</td>
+          </tr>
+          <tr>
+            <th>2026年4月</th>
+            <td>JPT 日本語能力試験　405点</td>
+          </tr>
+          <tr>
+            <th>2026年10月</th>
+            <td>BJT ビジネス日本語能力試験　342点</td>
+          </tr>
+        </table>
+
+        <h3>語学</h3>
+        <table>
+          <tr>
+            <th>ネパール語</th>
+            <td>母国語</td>
+          </tr>
+          <tr>
+            <th>日本語</th>
+            <td>日常会話レベル</td>
+          </tr>
+          <tr>
+            <th>英語</th>
+            <td>日常会話レベル</td>
+          </tr>
+          <tr>
+            <th>ヒンディー語</th>
+            <td>ビジネスレベル</td>
+          </tr>
+        </table>
+        <p>学校の授業は日本語で、日本語はアルバイトでも毎日使っています。</p>
+      </section>
+
+      <!-- 制作物 -->
+      <section id="works">
+        <h2>制作物</h2>
+        <p class="note">学校で学んだことを練習するために、自分で作った個人プロジェクトです。クライアントの仕事ではなく、学生の作品です。</p>
+
+        <article class="work">
+          <div class="work-head">
+            <h3>1. ネパール旅行ウェブサイト</h3>
+            <span class="kind">個人制作</span>
+          </div>
+          <p class="tech">HTML / CSS / JavaScript</p>
+
+          <div class="preview" aria-hidden="true">
+            <div class="preview-bar"><i></i><i></i><i></i><span>Nepal Travel — トップページ</span></div>
+            <div class="preview-body">
+              <p class="preview-title">Visit Nepal</p>
+              <p class="preview-sub">Kathmandu ・ Pokhara ・ Everest ・ Annapurna</p>
+              <div class="preview-row">
+                <div class="preview-chip"><b>観光地</b></div>
+                <div class="preview-chip"><b>食べ物</b></div>
+                <div class="preview-chip"><b>文化・お祭り</b></div>
+                <div class="preview-chip"><b>季節</b>春・夏・秋・冬</div>
+              </div>
+            </div>
+          </div>
+
+          <p>
+            私の出身国、ネパールの観光ウェブサイトです。カトマンズ、ポカラ、
+            エベレスト、アンナプルナの4つの場所のページを作りました。
+            各場所には観光地、食べ物、文化のページがあり、季節（春・夏・秋・冬）
+            ごとのページもあるので、1ページだけではなく、複数ページのサイトです。
+          </p>
+          <dl>
+            <dt>工夫したこと</dt>
+            <dd>サイトの構成を自分で考え、ページをデザインし、HTML・CSS・JavaScriptでコーディングしました。写真をクリックすると大きく表示されます。</dd>
+            <dt>学んだこと</dt>
+            <dd>ページが多いサイトで、すべてのページのデザインを統一する方法と、パソコンだけでなくスマートフォンでも見やすいレイアウトの作り方を学びました。</dd>
+          </dl>
+        </article>
+
+        <article class="work">
+          <div class="work-head">
+            <h3>2. カトマンズ・クローゼット</h3>
+            <span class="kind">個人制作</span>
+          </div>
+          <p class="tech">HTML / CSS / JavaScript</p>
+
+          <div class="preview" aria-hidden="true">
+            <div class="preview-bar"><i></i><i></i><i></i><span>Kathmandu Closet — ショップのトップ</span></div>
+            <div class="preview-body">
+              <p class="preview-title">Kathmandu Closet</p>
+              <p class="preview-sub">オンラインの服屋さん</p>
+              <div class="preview-row">
+                <div class="preview-chip"><b>商品ページ</b></div>
+                <div class="preview-chip"><b>カート</b></div>
+                <div class="preview-chip"><b>注文フォーム</b></div>
+              </div>
+            </div>
+          </div>
+
+          <p>
+            ショップサイトの作り方を練習するために作った、オンラインの服屋さんです。
+            商品一覧、商品ページ、カート、注文フォームがあります。支払いには、
+            ネパールで使われている決済サービスのeSewaをテストモードで接続し、
+            本物のお金を使わずにオンライン決済の仕組みを確認しました。
+          </p>
+          <dl>
+            <dt>工夫したこと</dt>
+            <dd>ショップのページをデザインし、カートと注文の流れを作りました。eSewaの接続はテストモードのみです。</dd>
+            <dt>学んだこと</dt>
+            <dd>商品ページから支払いまで、ショッピングサイトの仕組みと、使う前に一つひとつの手順を丁寧に確認することの大切さを学びました。</dd>
+          </dl>
+        </article>
+      </section>
+
+      <!-- プロフィール -->
+      <section id="profile">
+        <h2>学歴・経歴</h2>
+
+        <h3>学歴</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2019 – 2021</span>
+            <span class="what"><b>Damak Model Secondary School</b>（ネパール）<span>高校</span></span>
+          </li>
+          <li>
+            <span class="when">2021 – 2023</span>
+            <span class="what"><b>Model Campus Damak</b>（ネパール）<span>マネジメント / 日本留学のため中途退学</span></span>
+          </li>
+          <li>
+            <span class="when">2023 – 2025</span>
+            <span class="what"><b>アジア国際語学センター</b><span>日本語学校</span></span>
+          </li>
+          <li>
+            <span class="when">2025 – 2027</span>
+            <span class="what"><b>東京マルチ・AI専門学校　Webエンジニア科</b><span>2027年3月卒業見込み</span></span>
+          </li>
+        </ul>
+
+        <h3>アルバイト経験</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2023.05 – 2025.06</span>
+            <span class="what"><b>ヤマト運輸</b></span>
+          </li>
+          <li>
+            <span class="when">2025.12 – 現在</span>
+            <span class="what"><b>ファミリーマート</b><span>現在も勤務中</span></span>
+          </li>
+        </ul>
+        <p>正社員の職歴はまだありません。学生で、2027年3月に卒業予定です。</p>
+      </section>
+
+      <!-- 連絡先 -->
+      <section id="contact">
+        <h2>連絡先</h2>
+        <div class="contact-box">
+          <p>ポートフォリオをご覧いただき、ありがとうございます。</p>
+          <p>卒業後の仕事についてご連絡いただける場合は、下記のメールアドレスまでお願いいたします。</p>
+          <div class="mail-slot">メールアドレス: <a href="mailto:nikhiljungkunwar@gmail.com">nikhiljungkunwar@gmail.com</a> </div>
+          <p class="small" style="margin-top:12px">クンワル・ニキル — 東京、日本</p>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- ================= English page ================= -->
+    <div class="lang-en">
+
+      <!-- Top introduction -->
+      <div class="intro">
+        <div class="intro-top">
+          <!-- My photo -->
+          <div class="photo-box"><img
+              src="images/photo.jpg"
+              alt="Photo of Kunwar Nikhil"></div>
+          <div class="intro-text">
+            <p class="from">From Nepal, living in Tokyo, Japan</p>
+            <h1>KUNWAR NIKHIL</h1>
+            <p class="name-jp">My name in Japanese: クンワル　ニキル</p>
+            <span class="target">Desired job: Web Designer / Web Programmer</span>
+            <p class="lead">
+              Hello, I am Nikhil. I am a student at Tokyo Multi AI College
+              (Tokyo Multi AI Senmon Gakko), in the Web Engineer department.
+              I am studying web design and programming, and I am looking for a career
+              as a web designer / web programmer after I graduate.
+            </p>
+            <p class="lead">
+              At school I study a wide range of subjects — from planning and designing
+              websites, to building them with HTML, CSS and JavaScript, and developing
+              with PHP and databases.
+            </p>
+          </div>
+        </div>
+        <ul class="intro-facts">
+          <li><b>School</b> Tokyo Multi AI College, Web Engineer department (entered April 2025 / graduating March 2027)
+          </li>
+          <li><b>From</b> Nepal</li>
+          <li><b>Living in</b> Tokyo, Japan</li>
+        </ul>
+      </div>
+
+      <!-- About -->
+      <section id="about-en">
+        <h2>About</h2>
+        <p>
+          I came from Nepal to Japan to study. First I studied Japanese at a
+          language school, and since April 2025 I have been studying web
+          engineering at Tokyo Multi AI College in Shinjuku, Tokyo.
+        </p>
+        <p>
+          In my course I learn how to plan a website, design it, and build it —
+          not only design or only code, but the whole process together. In the
+          second year we also study server building, databases and SEO basics.
+        </p>
+        <p>
+          Outside of school I work part-time in Japan, first at Yamato and now
+          at FamilyMart. Working in Japan has taught me to be responsible and
+          to communicate carefully with different people.
+        </p>
+
+        <h3>My strength</h3>
+        <div class="pr-box">
+          <p>
+            My strength is teamwork and not giving up until the end. When I
+            played cricket in Nepal, my team won a district championship.
+            During the matches there was pain and a lot of pressure, but I kept
+            my role, kept talking with my teammates, and we won together.
+          </p>
+          <p>
+            I want to work in the same way in a company — communicating well
+            with the people around me, taking responsibility for my work, and
+            solving problems together with the team.
+          </p>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills-en">
+        <h2>Skills</h2>
+        <p class="note">These are the subjects I am studying in my course at school, and the tools I use in my own
+          projects.</p>
+
+        <table>
+          <tr>
+            <th>Web development</th>
+            <td>
+              <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Programming / Database</th>
+            <td>
+              <ul>
+                <li>PHP</li>
+                <li>Java</li>
+                <li>SQL / Database</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Design / Planning</th>
+            <td>
+              <ul>
+                <li>Web design / UI design</li>
+                <li>Photoshop / Illustrator (basic)</li>
+                <li>Website planning</li>
+              </ul>
+            </td>
+          </tr>
+          <tr>
+            <th>Other</th>
+            <td>
+              <ul>
+                <li>Server building basics</li>
+                <li>SEO basics</li>
+                <li>Team development</li>
+              </ul>
+            </td>
+          </tr>
+        </table>
+
+        <h3>Certifications</h3>
+        <table>
+          <tr>
+            <th>July 2025</th>
+            <td>Certify Web Creator Ability Certification Exam — Standard — Passed</td>
+          </tr>
+          <tr>
+            <th>January 2026</th>
+            <td>Certify Web Creator Ability Certification Exam — Expert — Passed</td>
+          </tr>
+          <tr>
+            <th>April 2026</th>
+            <td>JPT Japanese Language Proficiency Test — 405 points</td>
+          </tr>
+          <tr>
+            <th>October 2026</th>
+            <td>BJT Business Japanese Proficiency Test — 342 points</td>
+          </tr>
+        </table>
+
+        <h3>Languages</h3>
+        <table>
+          <tr>
+            <th>Nepali</th>
+            <td>Native</td>
+          </tr>
+          <tr>
+            <th>Japanese</th>
+            <td>Daily conversation</td>
+          </tr>
+          <tr>
+            <th>English</th>
+            <td>Daily conversation</td>
+          </tr>
+          <tr>
+            <th>Hindi</th>
+            <td>Business level</td>
+          </tr>
+        </table>
+        <p>My classes at school are in Japanese, and I use Japanese every day at my part-time job too.</p>
+      </section>
+
+      <!-- Works -->
+      <section id="works-en">
+        <h2>Works</h2>
+        <p class="note">These are personal projects I made myself to practise what I learn at school. They are student
+          projects, not work for clients.</p>
+
+        <article class="work">
+          <div class="work-head">
+            <h3>1. Nepal Travel Website</h3>
+            <span class="kind">Personal project</span>
+          </div>
+          <p class="tech">HTML / CSS / JavaScript</p>
+
+          <div class="preview" aria-hidden="true">
+            <div class="preview-bar"><i></i><i></i><i></i><span>Nepal Travel — Top page</span></div>
+            <div class="preview-body">
+              <p class="preview-title">Visit Nepal</p>
+              <p class="preview-sub">Kathmandu ・ Pokhara ・ Everest ・ Annapurna</p>
+              <div class="preview-row">
+                <div class="preview-chip"><b>Famous Places</b></div>
+                <div class="preview-chip"><b>Food</b></div>
+                <div class="preview-chip"><b>Culture &amp; Festivals</b></div>
+                <div class="preview-chip"><b>Seasons</b>Spring · Summer · Autumn · Winter</div>
+              </div>
+            </div>
+          </div>
+
+          <p>
+            A tourism website about my home country, Nepal. I made pages for
+            four places — Kathmandu, Pokhara, Everest and Annapurna. Each place
+            has pages for famous places, food and culture, and there are also
+            pages for each season (spring, summer, autumn, winter), so it is a
+            multi-page site, not just one page.
+          </p>
+          <dl>
+            <dt>What I did</dt>
+            <dd>Planned the site structure myself, designed the pages, and coded them with HTML, CSS and JavaScript.
+              Photos open in a larger view when clicked.</dd>
+            <dt>What I learned</dt>
+            <dd>How to organise a site with many pages so the design stays the same on every page, and how to make the
+              layout work on a phone as well as a computer.</dd>
+          </dl>
+        </article>
+
+        <article class="work">
+          <div class="work-head">
+            <h3>2. Kathmandu Closet</h3>
+            <span class="kind">Personal project</span>
+          </div>
+          <p class="tech">HTML / CSS / JavaScript</p>
+
+          <div class="preview" aria-hidden="true">
+            <div class="preview-bar"><i></i><i></i><i></i><span>Kathmandu Closet — Shop top page</span></div>
+            <div class="preview-body">
+              <p class="preview-title">Kathmandu Closet</p>
+              <p class="preview-sub">Online clothing shop</p>
+              <div class="preview-row">
+                <div class="preview-chip"><b>Products</b></div>
+                <div class="preview-chip"><b>Cart</b></div>
+                <div class="preview-chip"><b>Checkout</b></div>
+              </div>
+            </div>
+          </div>
+
+          <p>
+            An online clothing shop I built to practise making a shop website.
+            It has a product list, product pages, a cart and a checkout form.
+            For payment, I connected eSewa (a payment service used in Nepal)
+            in test mode, so I could check how online payment works without
+            real money.
+          </p>
+          <dl>
+            <dt>What I did</dt>
+            <dd>Designed the shop pages and built the cart and checkout flow. The eSewa connection runs in test mode
+              only.</dd>
+            <dt>What I learned</dt>
+            <dd>How a shopping site works from product page to payment, and how to check each step carefully before it
+              is used.</dd>
+          </dl>
+        </article>
+      </section>
+
+      <!-- Profile -->
+      <section id="profile-en">
+        <h2>Profile</h2>
+
+        <h3>Education</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2019 – 2021</span>
+            <span class="what"><b>Damak Model Secondary School</b> (Nepal)<span>Secondary school</span></span>
+          </li>
+          <li>
+            <span class="when">2021 – 2023</span>
+            <span class="what"><b>Model Campus Damak</b> (Nepal)<span>Management — left to study in Japan</span></span>
+          </li>
+          <li>
+            <span class="when">2023 – 2025</span>
+            <span class="what"><b>Asia International Language Center</b><span>Japanese language school</span></span>
+          </li>
+          <li>
+            <span class="when">2025 – 2027</span>
+            <span class="what"><b>Tokyo Multi AI College — Web Engineer department</b><span>Graduating March
+                2027</span></span>
+          </li>
+        </ul>
+
+        <h3>Part-time work in Japan</h3>
+        <ul class="timeline">
+          <li>
+            <span class="when">2023.05 – 2025.06</span>
+            <span class="what"><b>Yamato</b></span>
+          </li>
+          <li>
+            <span class="when">2025.12 – now</span>
+            <span class="what"><b>FamilyMart</b><span>Still working there now</span></span>
+          </li>
+        </ul>
+        <p>Full-time work history: none yet — I am a student, graduating in March 2027.</p>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact-en">
+        <h2>Contact</h2>
+        <div class="contact-box">
+          <p>Thank you for reading my portfolio.</p>
+          <p>If you would like to contact me about work after graduation, please use the email address below.</p>
+          <div class="mail-slot">Email: <a href="mailto:nikhiljungkunwar@gmail.com">nikhiljungkunwar@gmail.com</a> </div>
+          <p class="small" style="margin-top:12px">Kunwar Nikhil — Tokyo, Japan</p>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner lang-jp">
+      <span>© 2026 Kunwar Nikhil</span>
+      <span>東京マルチ・AI専門学校　Webエンジニア科</span>
+    </div>
+    <div class="footer-inner lang-en">
+      <span>© 2026 Kunwar Nikhil</span>
+      <span>Tokyo Multi AI College — Web Engineer department</span>
+    </div>
+  </footer>
+
+  <script>
+    // 言語を切りかえるための小さなプログラム
+    function showLang(lang) {
+      var jpList = document.getElementsByClassName("lang-jp");
+      var enList = document.getElementsByClassName("lang-en");
+      var i;
+
+      // 日本語の部分を見せるか隠すか
+      for (i = 0; i < jpList.length; i++) {
+        if (lang == "jp") {
+          jpList[i].style.display = "";
+        } else {
+          jpList[i].style.display = "none";
+        }
+      }
+
+      // 英語の部分を見せるか隠すか
+      // CSSで display: none にしているので、見せるときは block を直接書きます
+      // （ "" に戻すだけだとCSSの none が残って表示されませんでした）
+      // ナビとフッターは flex のままにします
+      for (i = 0; i < enList.length; i++) {
+        if (lang == "en") {
+          if (enList[i].tagName == "NAV" || enList[i].className.indexOf("footer-inner") >= 0) {
+            enList[i].style.display = "flex";
+          } else {
+            enList[i].style.display = "block";
+          }
+        } else {
+          enList[i].style.display = "none";
+        }
+      }
+
+      // 選んだボタンの色を変える
+      if (lang == "jp") {
+        document.getElementById("btn-jp").className = "lang-btn on";
+        document.getElementById("btn-en").className = "lang-btn";
+        document.title = "クンワル・ニキル — ポートフォリオ";
+        document.documentElement.lang = "ja";
+      } else {
+        document.getElementById("btn-jp").className = "lang-btn";
+        document.getElementById("btn-en").className = "lang-btn on";
+        document.title = "Kunwar Nikhil — Portfolio";
+        document.documentElement.lang = "en";
+      }
+    }
+  </script>
+
+</body>
+
+</html>
